@@ -1,0 +1,4 @@
+db.php
+uploads/receipts/*
+!uploads/.htaccess
+.DS_Store
